@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour apprev="17873" start="node2" appversion="6.1.2">
+  <panorama id="node2">
+    <input width="1754" levelbias="0.400" overlap="1" height="1754" levelingroll="0" leveltilesize="510" levelbiashidpi="1.000" levelingpitch="0" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level width="1754" height="1754" preload="0" predecode="0"/>
+      <level width="877" height="877" preload="0" predecode="0"/>
+      <level width="438" height="438" preload="1" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="0">
+      <start projection="4" tilt="0" fov="70" pan="0"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fovfisheye="360" tilt="90" scaletofit="1" fov="120" pan="360"/>
+    </view>
+    <userdata datetime="10.07.2026 9:56" comment="" longitude="" nodeid="node2" copyright="" latitude="" description="" author="" title="" customnodeid="" tags="Новая папка (1)" source="" info=""/>
+    <hotspots wordwrap="1" width="180" height="20">
+      <label wordwrap="1" border="1" width="180" backgroundalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textalpha="1" height="20" borderalpha="1" borderradius="1" enabled="1" textcolor="0x000000" background="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot url="{node3}" tilt="-14.32" skinid="ht_node" target="71.6/-21.0/91.8" description="" id="Point01" title="" pan="-211.9"/>
+      <hotspot url="{node5}" tilt="-19.13" skinid="ht_node" target="-54.1/-1.9/84.2" description="" id="Point01" title="" pan="-137.86"/>
+      <hotspot url="{node4}" tilt="-12.65" skinid="ht_node" target="63.9/-26.9/84.9" description="" id="Point01" title="" pan="-19.16"/>
+    </hotspots>
+    <media>
+      <image width="600" rotx="0.000" roty="0.000" height="600" tilt="-86.020" fov="30.000" id="Element01" stretch="1.000" handcursor="0" pan="-219.230" clickmode="0" rotz="-39.000">
+        <source url="media/Без имени-1.jpg"/>
+      </image>
+    </media>
+    <transition zoomoutpause="1" blendtime="1" softedge="0" zoomspeed="2" zoomfov="20" enabled="1" zoomin="0" type="crossdissolve" blendcolor="0x000000" zoomout="0"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" lockedmouse="0" lockedwheel="0" sensitivity="8" invertcontrol="1" contextfullscreen="1" lockedkeyboard="0" rubberband="0" speedwheel="1" hideabout="0" contextprojections="0" simulatemass="1"/>
+  </panorama>
+  <panorama id="node3">
+    <input width="1774" levelbias="0.400" overlap="1" height="1774" levelingroll="0" leveltilesize="510" levelbiashidpi="1.000" levelingpitch="0" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level width="1774" height="1774" preload="0" predecode="0"/>
+      <level width="887" height="887" preload="0" predecode="0"/>
+      <level width="443" height="443" preload="1" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="0">
+      <start projection="4" tilt="0" fov="70" pan="0"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fovfisheye="360" tilt="90" scaletofit="1" fov="120" pan="360"/>
+    </view>
+    <userdata datetime="10.07.2026 10:02" comment="" longitude="" nodeid="node3" copyright="" latitude="" description="" author="" title="" customnodeid="" tags="Новая папка (1)" source="" info=""/>
+    <hotspots wordwrap="1" width="180" height="20">
+      <label wordwrap="1" border="1" width="180" backgroundalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textalpha="1" height="20" borderalpha="1" borderradius="1" enabled="1" textcolor="0x000000" background="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot url="{node2}" tilt="-19.42" skinid="ht_node" target="-28.0/-30.0/84.2" description="" id="Point01" title="" pan="-137.9"/>
+      <hotspot url="{node7}" tilt="-11.56" skinid="ht_node" target="-47.0/-18.0/70.0" description="" id="Point02" title="" pan="-232.13"/>
+    </hotspots>
+    <media>
+      <image width="600" rotx="0.000" roty="0.000" height="600" tilt="-81.380" fov="30.000" id="Element01" stretch="1.000" handcursor="0" pan="-286.350" clickmode="0" rotz="-99.000">
+        <source url="media/Без имени-1.jpg"/>
+      </image>
+    </media>
+    <transition zoomoutpause="1" blendtime="1" softedge="0" zoomspeed="2" zoomfov="20" enabled="1" zoomin="0" type="crossdissolve" blendcolor="0x000000" zoomout="0"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" lockedmouse="0" lockedwheel="0" sensitivity="8" invertcontrol="1" contextfullscreen="1" lockedkeyboard="0" rubberband="0" speedwheel="1" hideabout="0" contextprojections="0" simulatemass="1"/>
+  </panorama>
+  <panorama id="node4">
+    <input width="1779" levelbias="0.400" overlap="1" height="1779" levelingroll="0" leveltilesize="510" levelbiashidpi="1.000" levelingpitch="0" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level width="1779" height="1779" preload="0" predecode="0"/>
+      <level width="889" height="889" preload="0" predecode="0"/>
+      <level width="444" height="444" preload="1" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="0">
+      <start projection="4" tilt="0" fov="70" pan="0"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fovfisheye="360" tilt="90" scaletofit="1" fov="120" pan="360"/>
+    </view>
+    <userdata datetime="10.07.2026 10:04" comment="" longitude="" nodeid="node4" copyright="" latitude="" description="" author="" title="" customnodeid="" tags="Новая папка (1)" source="" info=""/>
+    <hotspots wordwrap="1" width="180" height="20">
+      <label wordwrap="1" border="1" width="180" backgroundalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textalpha="1" height="20" borderalpha="1" borderradius="1" enabled="1" textcolor="0x000000" background="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot url="{node2}" tilt="-8.2" skinid="ht_node" target="152.0/-29.0/83.9" description="" id="Point01" title="" pan="-122.6"/>
+      <hotspot url="{node9}" tilt="-7.96" skinid="ht_node" target="-34.6/-30.9/70.5" description="" id="Point02" title="" pan="-59.36"/>
+      <hotspot url="" tilt="-31.62" skinid="ht_info" target="" description="Стол ____&#xa;Цена ____&#xa;Описание_____" id="Point03" title="" pan="-308.94"/>
+      <hotspot url="" tilt="-23.32" skinid="ht_info" target="" description="Описание стула" id="Point04" title="" pan="-253.7"/>
+    </hotspots>
+    <media>
+      <image width="600" rotx="-5.000" roty="0.000" height="600" tilt="-87.860" fov="30.000" id="Element01" stretch="1.000" handcursor="0" pan="-211.740" clickmode="0" rotz="-27.000">
+        <source url="media/Без имени-1.jpg"/>
+      </image>
+      <image width="1130" rotx="9.000" roty="18.000" height="800" tilt="9.670" fov="30.000" id="Element02" stretch="1.000" handcursor="0" pan="-304.590" clickmode="0" rotz="-3.000">
+        <source url="media/0c57dcc42513b27595cbff7db70240c8.jpg"/>
+      </image>
+    </media>
+    <transition zoomoutpause="1" blendtime="1" softedge="0" zoomspeed="2" zoomfov="20" enabled="1" zoomin="0" type="crossdissolve" blendcolor="0x000000" zoomout="0"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" lockedmouse="0" lockedwheel="0" sensitivity="8" invertcontrol="1" contextfullscreen="1" lockedkeyboard="0" rubberband="0" speedwheel="1" hideabout="0" contextprojections="0" simulatemass="1"/>
+  </panorama>
+  <panorama id="node5">
+    <input width="1780" levelbias="0.400" overlap="1" height="1780" levelingroll="0" leveltilesize="510" levelbiashidpi="1.000" levelingpitch="0" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level width="1780" height="1780" preload="0" predecode="0"/>
+      <level width="890" height="890" preload="0" predecode="0"/>
+      <level width="445" height="445" preload="1" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="0">
+      <start projection="4" tilt="0" fov="70" pan="0"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fovfisheye="360" tilt="90" scaletofit="1" fov="120" pan="360"/>
+    </view>
+    <userdata datetime="10.07.2026 10:05" comment="" longitude="" nodeid="node5" copyright="" latitude="" description="" author="" title="" customnodeid="" tags="Новая папка (1)" source="" info=""/>
+    <hotspots wordwrap="1" width="180" height="20">
+      <label wordwrap="1" border="1" width="180" backgroundalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textalpha="1" height="20" borderalpha="1" borderradius="1" enabled="1" textcolor="0x000000" background="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot url="{node2}" tilt="-11.98" skinid="ht_node" target="44.1/-8.3/70.0" description="" id="Point01" title="" pan="-231.04"/>
+      <hotspot url="{node7}" tilt="-9.07" skinid="ht_node" target="-98.9/-25.1/70.3" description="" id="Point02" title="" pan="-114.87"/>
+      <hotspot url="{node9}" tilt="-10.61" skinid="ht_node" target="30.1/-35.9/76.9" description="" id="Point03" title="" pan="-319.43"/>
+    </hotspots>
+    <media>
+      <image width="600" rotx="0.000" roty="0.000" height="600" tilt="-86.960" fov="30.000" id="Element01" stretch="1.000" handcursor="0" pan="-68.200" clickmode="0" rotz="-63.000">
+        <source url="media/Без имени-1.jpg"/>
+      </image>
+    </media>
+    <transition zoomoutpause="1" blendtime="1" softedge="0" zoomspeed="2" zoomfov="20" enabled="1" zoomin="0" type="crossdissolve" blendcolor="0x000000" zoomout="0"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" lockedmouse="0" lockedwheel="0" sensitivity="8" invertcontrol="1" contextfullscreen="1" lockedkeyboard="0" rubberband="0" speedwheel="1" hideabout="0" contextprojections="0" simulatemass="1"/>
+  </panorama>
+  <panorama id="node7">
+    <input width="1779" levelbias="0.400" overlap="1" height="1779" levelingroll="0" leveltilesize="510" levelbiashidpi="1.000" levelingpitch="0" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level width="1779" height="1779" preload="0" predecode="0"/>
+      <level width="889" height="889" preload="0" predecode="0"/>
+      <level width="444" height="444" preload="1" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="0">
+      <start projection="4" tilt="0" fov="70" pan="0"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fovfisheye="360" tilt="90" scaletofit="1" fov="120" pan="360"/>
+    </view>
+    <userdata datetime="10.07.2026 10:06" comment="" longitude="" nodeid="node7" copyright="" latitude="" description="" author="" title="" customnodeid="" tags="Новая папка (1)" source="" info=""/>
+    <hotspots wordwrap="1" width="180" height="20">
+      <label wordwrap="1" border="1" width="180" backgroundalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textalpha="1" height="20" borderalpha="1" borderradius="1" enabled="1" textcolor="0x000000" background="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot url="{node3}" tilt="-17.12" skinid="ht_node" target="-50.0/-29.0/92.1" description="" id="Point01" title="" pan="-225.01"/>
+      <hotspot url="{node5}" tilt="-12.08" skinid="ht_node" target="41.0/-8.0/76.9" description="" id="Point02" title="" pan="-326.71"/>
+    </hotspots>
+    <media>
+      <image width="600" rotx="0.000" roty="0.000" height="600" tilt="-89.230" fov="30.000" id="Element01" stretch="1.000" handcursor="0" pan="-87.750" clickmode="0" rotz="0.000">
+        <source url="media/Без имени-1.jpg"/>
+      </image>
+    </media>
+    <transition zoomoutpause="1" blendtime="1" softedge="0" zoomspeed="2" zoomfov="20" enabled="1" zoomin="0" type="crossdissolve" blendcolor="0x000000" zoomout="0"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" lockedmouse="0" lockedwheel="0" sensitivity="8" invertcontrol="1" contextfullscreen="1" lockedkeyboard="0" rubberband="0" speedwheel="1" hideabout="0" contextprojections="0" simulatemass="1"/>
+  </panorama>
+  <panorama id="node9">
+    <input width="1779" levelbias="0.400" overlap="1" height="1779" levelingroll="0" leveltilesize="510" levelbiashidpi="1.000" levelingpitch="0" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level width="1779" height="1779" preload="0" predecode="0"/>
+      <level width="889" height="889" preload="0" predecode="0"/>
+      <level width="444" height="444" preload="1" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="0">
+      <start projection="4" tilt="0" fov="70" pan="0"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fovfisheye="360" tilt="90" scaletofit="1" fov="120" pan="360"/>
+    </view>
+    <userdata datetime="10.07.2026 10:10" comment="" longitude="" nodeid="node9" copyright="" latitude="" description="" author="" title="" customnodeid="" tags="Новая папка (1)" source="" info=""/>
+    <hotspots wordwrap="1" width="180" height="20">
+      <label wordwrap="1" border="1" width="180" backgroundalpha="1" backgroundcolor="0xffffff" bordercolor="0x000000" textalpha="1" height="20" borderalpha="1" borderradius="1" enabled="1" textcolor="0x000000" background="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1" handcursor="1"/>
+      <hotspot url="{node4}" tilt="-14.89" skinid="ht_node" target="130.0/-17.0/77.2" description="" id="Point01" title="" pan="-224.4"/>
+      <hotspot url="{node5}" tilt="-9.42" skinid="ht_node" target="-142.4/-20.0/70.5" description="" id="Point02" title="" pan="-98"/>
+    </hotspots>
+    <media>
+      <image width="600" rotx="0.000" roty="0.000" height="600" tilt="-88.000" fov="30.000" id="Element01" stretch="1.000" handcursor="0" pan="-139.450" clickmode="0" rotz="-51.000">
+        <source url="media/Без имени-1.jpg"/>
+      </image>
+    </media>
+    <transition zoomoutpause="1" blendtime="1" softedge="0" zoomspeed="2" zoomfov="20" enabled="1" zoomin="0" type="crossdissolve" blendcolor="0x000000" zoomout="0"/>
+    <flyintransition enabled="1" speed="1.00"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" lockedmouse="0" lockedwheel="0" sensitivity="8" invertcontrol="1" contextfullscreen="1" lockedkeyboard="0" rubberband="0" speedwheel="1" hideabout="0" contextprojections="0" simulatemass="1"/>
+  </panorama>
+  <masternode>
+    <userdata datetime="" comment="" longitude="" nodeid="master" copyright="" latitude="" description="" author="" title="" customnodeid="" tags="" source="" info=""/>
+  </masternode>
+</tour>
